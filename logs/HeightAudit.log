@@ -1,0 +1,34 @@
+def Erdos364.Score.Comparison : Prop :=
+∀ (n : ℕ),
+  Erdos364.Triple n →
+    27.4 ≤ Real.log ↑n →
+      ∃ k,
+        2 ≤ k ∧
+          k ≤ 12 ∧
+            k ∣ 24 ∧
+              Erdos364.Score.total n ≤
+                7 / √3 *
+                    (2 * Erdos364.Score.splitHeight n + Real.log (↑k / 2) + Real.log 8 + Real.log 12 +
+                      4 * Erdos364.Score.theta) +
+                  Erdos364.Score.errorTerm n k
+def Erdos364.HeightBound : Prop :=
+∀ {n a b : ℕ}, Erdos364.Triple n → Erdos364.Rep n a b → n * b ^ 3 ≤ 2 ^ 114
+def Erdos364.Sieve.FineCensus : ℕ → Prop :=
+fun top =>
+  ∀ (A X C : ℤ) (b : ℕ),
+    0 < A →
+      A ≤ 295 →
+        0 ≤ X →
+          2 * X ≤ A →
+            A ≤ C →
+              A * C - X ^ 2 = ↑b →
+                0 < b → b < top → Squarefree b → Erdos364.Lattice.Primitive A X C → Erdos364.Sieve.FineRow b A X
+'Erdos364.Relative.split12_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.inert12_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.conditional_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Relative.conditional_finite (hc : Erdos364.Sieve.FineCensus 32736) :
+  ¬∃ n, n.Powerful ∧ (n + 1).Powerful ∧ (n + 2).Powerful

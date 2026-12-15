@@ -1,0 +1,8 @@
+b 258 T 28416 groups 1 {'rows': 1184, 'bands2': 4, 'fractions': 304, 'rbits': 25, 'sbits': 36, 'gcd': 607, 'mask': 260, 'bands1': 296, 'overlap': 17}
+b 259 T 98664 groups 13 {'rows': 24666, 'bands2': 22, 'fractions': 2842, 'rbits': 30, 'sbits': 34, 'mask': 9296, 'gcd': 11419, 'overlap': 1131, 'bands1': 2798}
+b 262 T 112536 groups 7 {'rows': 14067, 'bands3': 1, 'fractions': 2333, 'rbits': 30, 'sbits': 42, 'gcd': 9580, 'bands2': 14, 'mask': 2132, 'bands1': 2302, 'overlap': 38}
+b 263 T 97752 groups 12 {'rows': 24438, 'bands2': 50, 'fractions': 6566, 'rbits': 30, 'sbits': 42, 'gcd': 11694, 'bands3': 1, 'mask': 6185, 'bands1': 6463, 'overlap': 45}
+b 265 T 97296 groups 12 {'rows': 24324, 'bands3': 1, 'fractions': 2120, 'rbits': 30, 'sbits': 41, 'mask': 7089, 'gcd': 13989, 'overlap': 1144, 'bands2': 16, 'bands1': 2085}
+b 266 T 111528 groups 7 {'rows': 13941, 'bands2': 16, 'fractions': 2188, 'rbits': 30, 'sbits': 40, 'bands3': 1, 'gcd': 3472, 'mask': 7275, 'overlap': 1024, 'bands1': 2153}
+b 267 T 24216 groups 1 {'rows': 2018, 'bands2': 5, 'fractions': 437, 'rbits': 25, 'sbits': 36, 'gcd': 1163, 'mask': 411, 'bands1': 427, 'overlap': 12}
+b 269 T 96432 groups 12 {'rows': 24108, 'bands3': 3, 'fractions': 8821, 'rbits': 30, 'sbits': 42, 'bands2': 72, 'gcd': 7183, 'mask': 8122, 'overlap': 60, 'bands1': 8668}

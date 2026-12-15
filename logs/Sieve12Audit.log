@@ -1,0 +1,8 @@
+'Erdos364.Sieve.Twelve.budget14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Twelve.rebate_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Twelve.bound_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Twelve.grids_ok' depends on axioms: [propext, Quot.sound]
+'Erdos364.Sieve.cap12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.conditional12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Mid.conditional12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Square.conditional12' depends on axioms: [propext, Classical.choice, Quot.sound]

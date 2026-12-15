@@ -1,0 +1,1 @@
+'Erdos364.Finite.case3' depends on axioms: [propext, Classical.choice, Quot.sound]

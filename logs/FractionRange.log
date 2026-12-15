@@ -1,0 +1,19 @@
+'Erdos364.Fraction.Task.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+        6.63 real         2.08 user         1.98 sys
+          2427518976  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              208516  page reclaims
+                4556  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  68  voluntary context switches
+               40711  involuntary context switches
+         19051305774  instructions retired
+         11870010209  cycles elapsed
+           417473000  peak memory footprint

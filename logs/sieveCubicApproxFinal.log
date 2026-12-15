@@ -1,0 +1,2 @@
+b 2 D 16777216 complete sectors per vector 1024 / 1024 sectors {'rightedge': 336, 'uniform': 1024, 'right': 1085, 'left': 573, 'leftedge': 326, 'rightplus': 392, 'leftplus': 342, 'rightnorm': 11, 'leftnorm': 7}
+b 3 D 1048576 complete sectors per vector 1024 / 1024 sectors {'rightnorm': 13, 'uniform': 1024, 'leftnorm': 6, 'rightplus': 420, 'right': 1094, 'leftplus': 329, 'rightedge': 278, 'left': 593, 'leftedge': 339}

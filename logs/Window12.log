@@ -1,0 +1,4 @@
+'Erdos364.Relative.kernel12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.remaining12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Relative.remaining12 (hl : Erdos364.Finite.Block 5 257) (hr : Erdos364.Finite.Block 400 4096) :
+  ¬∃ n, n.Powerful ∧ (n + 1).Powerful ∧ (n + 2).Powerful

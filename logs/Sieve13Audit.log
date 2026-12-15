@@ -1,0 +1,7 @@
+'Erdos364.Sieve.Lower.residual_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Lower.bound_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Lower.grids_ok' depends on axioms: [propext, Quot.sound]
+'Erdos364.Sieve.cap13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.conditional13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Mid.conditional13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Square.conditional13' depends on axioms: [propext, Classical.choice, Quot.sound]

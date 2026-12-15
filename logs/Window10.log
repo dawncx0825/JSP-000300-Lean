@@ -1,0 +1,4 @@
+'Erdos364.Relative.first_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.remaining10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Relative.remaining10 (hl : Erdos364.Finite.Block 10 257) (hr : Erdos364.Finite.Block 400 4096) :
+  ¬∃ n, n.Powerful ∧ (n + 1).Powerful ∧ (n + 2).Powerful

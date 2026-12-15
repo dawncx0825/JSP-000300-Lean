@@ -1,0 +1,19 @@
+'Erdos364.Fraction.Plan.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+        4.54 real         1.62 user         1.44 sys
+          1938309120  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              167198  page reclaims
+                1178  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 664  voluntary context switches
+               26798  involuntary context switches
+         15175794594  instructions retired
+          8944192762  cycles elapsed
+           339511048  peak memory footprint

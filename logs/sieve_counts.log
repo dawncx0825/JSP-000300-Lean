@@ -1,0 +1,6 @@
+old 135003348
+b < 416128 raw 95641062 after 3 sieve 95641062 decrease 29.157%
+b < 147456 raw 20395211 after 3 sieve 16431474 decrease 87.829%
+b < 131072 raw 17118321 after 3 sieve 14261482 decrease 89.436%
+b < 65536 raw 6116448 after 3 sieve 6116448 decrease 95.469%
+b < 32768 raw 2192051 after 3 sieve 2192051 decrease 98.376%

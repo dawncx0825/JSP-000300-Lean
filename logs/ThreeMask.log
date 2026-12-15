@@ -1,0 +1,21 @@
+'Erdos364.Three.Mask.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 21.74
+user 1.59
+sys 2.60
+          1739112448  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              167832  page reclaims
+               17020  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  51  voluntary context switches
+               81245  involuntary context switches
+         17029285819  instructions retired
+         12683031621  cycles elapsed
+           335971792  peak memory footprint

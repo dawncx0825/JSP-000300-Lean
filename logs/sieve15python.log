@@ -1,0 +1,19 @@
+total high filter left right deep-left deep-right [1065965, 10079, 950284, 100378, 5202, 22, 0] exceptions [] 0
+        7.62 real         6.58 user         0.05 sys
+             9781248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                1788  page reclaims
+                  19  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  28  voluntary context switches
+                7039  involuntary context switches
+         76927218884  instructions retired
+         21476564317  cycles elapsed
+             5980448  peak memory footprint

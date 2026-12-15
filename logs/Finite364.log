@@ -1,0 +1,6 @@
+'Erdos364.Relative.no_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Relative.remaining (h : Erdos364.Finite.Block 2 16384) : ¬∃ n, n.Powerful ∧ (n + 1).Powerful ∧ (n + 2).Powerful
+'Erdos364.Relative.remaining_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Relative.remaining_split (hl : Erdos364.Finite.Block 2 257) (hr : Erdos364.Finite.Block 258 16384) :
+  ¬∃ n, n.Powerful ∧ (n + 1).Powerful ∧ (n + 2).Powerful

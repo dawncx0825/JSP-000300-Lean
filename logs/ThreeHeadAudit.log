@@ -1,0 +1,29 @@
+'Erdos364.Sieve.Approx.Band.ThreeHead.head2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Sieve.Approx.Band.ThreeHead.head3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Three.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Three.Principal.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Three.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Three.Certified.join' depends on axioms: [propext, Quot.sound]
+'Erdos364.Three.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Three.finish_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Three.finish_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 22.67
+user 1.63
+sys 3.77
+          2118156288  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              177257  page reclaims
+               91422  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3947  voluntary context switches
+              140153  involuntary context switches
+         21265015890  instructions retired
+         16373114409  cycles elapsed
+           405758800  peak memory footprint

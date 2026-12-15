@@ -1,0 +1,97 @@
+'Erdos364.Lift.B129.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B130.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B131.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B133.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B134.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B137.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B138.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B139.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B141.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B142.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B143.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B145.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B146.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B149.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B151.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B154.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B155.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B157.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B158.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B159.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B161.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B163.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B165.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B166.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B167.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B170.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B173.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B174.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B177.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B178.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B179.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B181.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B182.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B183.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B185.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B186.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B187.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B190.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B191.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B193.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B194.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B195.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B197.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B199.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B201.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B202.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B203.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B205.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B206.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B209.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B210.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B211.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B213.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B214.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B215.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B217.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B218.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B219.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B221.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B222.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B223.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B226.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B227.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B229.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B230.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B231.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B233.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B235.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B237.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B238.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B239.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B241.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B246.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B247.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B249.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B251.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B253.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B254.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B255.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+      357.03 real       230.48 user        57.56 sys
+          2462121984  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              894681  page reclaims
+               32805  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                8631  voluntary context switches
+             5320581  involuntary context switches
+       1396902420275  instructions retired
+        880404928265  cycles elapsed
+          2285257432  peak memory footprint

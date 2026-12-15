@@ -1,0 +1,31 @@
+'Erdos364.Fraction.FormB21A1X0H0.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A1X0H1.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A1X0H2.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A2X1H0.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A2X1H1.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A2X1H2.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A3X0H0.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A3X0H1.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A3X0H2.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A5X2H0.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A5X2H1.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21A5X2H2.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB21.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+      135.00 real        54.04 user        11.64 sys
+          1340686336  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              568384  page reclaims
+              148636  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               13581  voluntary context switches
+              828057  involuntary context switches
+        301793148860  instructions retired
+        204318334463  cycles elapsed
+           842999016  peak memory footprint

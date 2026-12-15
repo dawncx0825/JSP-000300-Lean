@@ -1,0 +1,11 @@
+'OAI.NumberTheory.Beal.RelativeCalibration.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Beal.RelativeBound.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Beal.RelativeBound.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.Neutral.rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.local_jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.uniform_of_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.uniform_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.conditional_of_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Relative.conditional_of_primes (h₁ : Erdos364.Relative.PrimeResult Erdos364.Relative.split12)
+  (h₂ : Erdos364.Relative.PrimeResult Erdos364.Relative.inert12) (hc : Erdos364.Sieve.FineCensus 32736) :
+  ¬∃ n, n.Powerful ∧ (n + 1).Powerful ∧ (n + 2).Powerful

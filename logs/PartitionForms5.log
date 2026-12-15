@@ -1,0 +1,19 @@
+'Erdos364.Finite.forms5' depends on axioms: [propext, Classical.choice, Quot.sound]
+       11.96 real         1.56 user         2.64 sys
+          2476998656  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              186129  page reclaims
+               20057  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1173  voluntary context switches
+               71251  involuntary context switches
+         17014777055  instructions retired
+         12319377436  cycles elapsed
+           411379928  peak memory footprint

@@ -1,0 +1,57 @@
+'Erdos364.Lift.B65.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B66.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B67.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B69.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B70.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B71.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B73.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B74.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B77.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B78.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B79.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B82.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B83.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B85.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B86.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B87.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B89.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B91.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B93.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B94.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B95.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B97.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B101.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B102.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B103.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B105.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B106.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B107.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B109.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B110.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B111.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B113.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B114.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B115.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B118.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B119.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B122.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B123.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Lift.B127.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+      775.58 real       368.68 user        58.87 sys
+          2250047488  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1801309  page reclaims
+               43757  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               19568  voluntary context switches
+             5604555  involuntary context switches
+       1942199894137  instructions retired
+       1276034149532  cycles elapsed
+          1310910688  peak memory footprint

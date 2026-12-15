@@ -1,0 +1,5 @@
+b 271 T 96000 groups 12 {'rows': 24000, 'bands3': 2, 'fractions': 5723, 'rbits': 30, 'sbits': 40, 'gcd': 12842, 'bands2': 35, 'mask': 5436, 'bands1': 5647, 'overlap': 38, 'fast_rows': 23744, 'fast_bits': 275248, 'fast_fractions': 5613}
+b 273 T 23904 groups 1 {'rows': 1992, 'bands2': 1, 'fractions': 225, 'rbits': 25, 'sbits': 35, 'mask': 729, 'gcd': 919, 'overlap': 120, 'bands1': 223, 'fast_rows': 1736, 'fast_bits': 7920, 'fast_fractions': 194}
+b 274 T 109560 groups 7 {'rows': 13695, 'bands3': 1, 'fractions': 3383, 'rbits': 30, 'sbits': 42, 'gcd': 7152, 'bands2': 28, 'overlap': 45, 'mask': 3145, 'bands1': 3324, 'fast_rows': 13439, 'fast_bits': 161195, 'fast_fractions': 3276}
+b 277 T 94752 groups 12 {'rows': 23688, 'bands3': 1, 'fractions': 3933, 'rbits': 30, 'sbits': 41, 'gcd': 16150, 'bands2': 28, 'mask': 3608, 'overlap': 27, 'bands1': 3874, 'fast_rows': 23432, 'fast_bits': 187552, 'fast_fractions': 3854}
+b 278 T 108600 groups 7 {'rows': 13575, 'bands3': 1, 'fractions': 3721, 'rbits': 30, 'sbits': 40, 'bands2': 31, 'gcd': 6404, 'mask': 3431, 'overlap': 52, 'bands1': 3656, 'fast_rows': 13319, 'fast_bits': 177167, 'fast_fractions': 3604}

@@ -1,0 +1,15 @@
+def Erdos364.Sieve.Budget14 : Prop :=
+∀ {n a b : ℕ},
+  Erdos364.Triple n →
+    Erdos364.Rep n a b →
+      27.4 ≤ Real.log ↑n →
+        0.34258 * Real.log ↑a + 1.04577 * Real.log ↑b ≤
+          10.12 + Erdos364.Sieve.fee2 (n.factorization 2) * Real.log 2 +
+            Erdos364.Sieve.fee3 (n.factorization 3) * Real.log 3
+'Erdos364.Relative.target_of_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.exact_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.sharp_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.sharp_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.budget14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Relative.budget14 : Erdos364.Sieve.Budget14

@@ -1,0 +1,21 @@
+'Erdos364.Three.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 25.12
+user 4.90
+sys 3.29
+          2281537536  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              173403  page reclaims
+               65938  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3739  voluntary context switches
+              128885  involuntary context switches
+         37887602379  instructions retired
+         24853734080  cycles elapsed
+           440162488  peak memory footprint

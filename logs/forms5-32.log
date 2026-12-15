@@ -1,0 +1,176 @@
+FormB5A1X0H0 92 Counter({'fraction': 18959, 'vectors': 6320, 'split': 3696, 'depth': 3}) 27422
+FormB5A1X0H1 39 Counter({'fraction': 6960, 'vectors': 2320, 'split': 2320, 'depth': 2}) 19098
+FormB5A1X0H2 0 Counter() 0
+FormB5A2X1H0 94 Counter({'fraction': 18945, 'vectors': 6315, 'split': 3702, 'depth': 3}) 23132
+FormB5A2X1H1 70 Counter({'fraction': 13836, 'vectors': 4612, 'split': 2306, 'depth': 2}) 26404
+FormB5A2X1H2 0 Counter() 0
+start FormB5 2026-12-16 01:19:27
+checked FormB5 1015.48 584.86 54.65
+FormB6A1X0H0 25 Counter({'fraction': 3500, 'vectors': 1167, 'split': 787, 'depth': 3}) 14992
+FormB6A1X0H1 8 Counter({'fraction': 1152, 'vectors': 384, 'split': 384, 'depth': 2}) 18619
+FormB6A1X0H2 0 Counter() 0
+FormB6A2X0H0 18 Counter({'fraction': 2640, 'vectors': 880, 'split': 400, 'depth': 3}) 15690
+FormB6A2X0H1 13 Counter({'fraction': 2025, 'split': 774, 'vectors': 675, 'depth': 3}) 17904
+FormB6A2X0H2 0 Counter() 0
+start FormB6 2026-12-16 01:36:25
+checked FormB6 248.27 101.86 11.48
+FormB7A1X0H0 47 Counter({'fraction': 6842, 'vectors': 2281, 'split': 1727, 'depth': 3}) 17205
+FormB7A1X0H1 14 Counter({'fraction': 2028, 'vectors': 676, 'split': 676, 'depth': 2}) 22204
+FormB7A1X0H2 0 Counter() 0
+start FormB7 2026-12-16 01:40:35
+checked FormB7 235.59 118.51 11.19
+FormB10A1X0H0 73 Counter({'fraction': 12020, 'vectors': 4007, 'split': 3598, 'depth': 3}) 16469
+FormB10A1X0H1 18 Counter({'fraction': 2889, 'vectors': 963, 'split': 963, 'depth': 2}) 19577
+FormB10A1X0H2 0 Counter() 0
+FormB10A2X0H0 57 Counter({'fraction': 9606, 'vectors': 3202, 'split': 2455, 'depth': 3}) 16874
+FormB10A2X0H1 34 Counter({'fraction': 5355, 'split': 2108, 'vectors': 1785, 'depth': 3}) 16947
+FormB10A2X0H2 0 Counter() 0
+start FormB10 2026-12-16 01:44:38
+checked FormB10 524.56 293.26 24.61
+FormB11A1X0H0 67 Counter({'fraction': 12956, 'vectors': 4319, 'split': 4015, 'depth': 3}) 24381
+FormB11A1X0H1 19 Counter({'fraction': 2964, 'vectors': 988, 'split': 988, 'depth': 2}) 17420
+FormB11A1X0H2 0 Counter() 0
+FormB11A3X1H0 63 Counter({'fraction': 12957, 'vectors': 4319, 'split': 1167, 'depth': 2}) 22158
+FormB11A3X1H1 16 Counter({'fraction': 2964, 'vectors': 988, 'depth': 1}) 19491
+FormB11A3X1H2 66 Counter({'fraction': 15918, 'vectors': 5306, 'split': 1180, 'depth': 2}) 31643
+start FormB11 2026-12-16 01:53:27
+checked FormB11 432.79 348.79 20.26
+FormB13A1X0H0 52 Counter({'fraction': 8873, 'split': 2991, 'vectors': 2958, 'depth': 4}) 19847
+FormB13A1X0H1 13 Counter({'fraction': 1845, 'vectors': 615, 'split': 615, 'depth': 2}) 17186
+FormB13A1X0H2 0 Counter() 0
+FormB13A2X1H0 52 Counter({'fraction': 8862, 'split': 2993, 'vectors': 2954, 'depth': 4}) 16721
+FormB13A2X1H1 22 Counter({'fraction': 3669, 'vectors': 1223, 'split': 612, 'depth': 2}) 16667
+FormB13A2X1H2 0 Counter() 0
+start FormB13 2026-12-16 02:00:42
+checked FormB13 236.76 194.0 11.63
+FormB14A1X0H0 38 Counter({'fraction': 3851, 'split': 1388, 'vectors': 1284, 'depth': 4}) 12350
+FormB14A1X0H1 7 Counter({'fraction': 768, 'vectors': 256, 'split': 256, 'depth': 2}) 12881
+FormB14A1X0H2 0 Counter() 0
+FormB14A2X0H0 28 Counter({'fraction': 3174, 'split': 1061, 'vectors': 1058, 'depth': 4}) 12674
+FormB14A2X0H1 12 Counter({'fraction': 1425, 'split': 568, 'vectors': 475, 'depth': 3}) 16472
+FormB14A2X0H2 0 Counter() 0
+FormB14A3X1H0 21 Counter({'fraction': 3189, 'vectors': 1063, 'split': 532, 'depth': 2}) 19504
+FormB14A3X1H1 17 Counter({'fraction': 2193, 'vectors': 731, 'split': 589, 'depth': 3}) 13833
+FormB14A3X1H2 23 Counter({'fraction': 3858, 'vectors': 1286, 'split': 608, 'depth': 3}) 17117
+start FormB14 2026-12-16 02:04:41
+checked FormB14 307.33 238.71 13.25
+FormB15A1X0H0 14 Counter({'fraction': 1235, 'split': 474, 'vectors': 412, 'depth': 4}) 10437
+start FormB15A1X0H0 2026-12-16 02:09:48
+checked FormB15A1X0H0 15.88 12.62 1.5
+FormB15A1X0H1 4 Counter({'fraction': 246, 'vectors': 82, 'split': 82, 'depth': 2}) 10252
+start FormB15A1X0H1 2026-12-16 02:10:04
+checked FormB15A1X0H1 6.74 5.01 1.2
+FormB15A1X0H2 0 Counter() 0
+start FormB15A1X0H2 2026-12-16 02:10:11
+checked FormB15A1X0H2 2.49 1.11 1.1
+FormB15A3X0H0 9 Counter({'fraction': 867, 'vectors': 289, 'split': 256, 'depth': 4}) 13138
+start FormB15A3X0H0 2026-12-16 02:10:13
+checked FormB15A3X0H0 14.57 9.75 1.36
+FormB15A3X0H1 6 Counter({'fraction': 645, 'split': 303, 'vectors': 215, 'depth': 3}) 14329
+start FormB15A3X0H1 2026-12-16 02:10:28
+checked FormB15A3X0H1 12.4 8.55 1.4
+FormB15A3X0H2 0 Counter() 0
+start FormB15A3X0H2 2026-12-16 02:10:40
+checked FormB15A3X0H2 2.75 1.17 1.16
+start FormB15 2026-12-16 02:10:43
+checked FormB15 3.23 1.5 1.11
+FormB17A1X0H0 49 Counter({'fraction': 7562, 'split': 3081, 'vectors': 2521, 'depth': 4}) 16012
+FormB17A1X0H1 10 Counter({'fraction': 1347, 'vectors': 449, 'split': 449, 'depth': 2}) 14078
+FormB17A1X0H2 0 Counter() 0
+FormB17A2X1H0 47 Counter({'fraction': 7551, 'split': 3076, 'vectors': 2517, 'depth': 4}) 16978
+FormB17A2X1H1 17 Counter({'fraction': 2661, 'vectors': 887, 'split': 444, 'depth': 2}) 19747
+FormB17A2X1H2 0 Counter() 0
+FormB17A3X1H0 34 Counter({'fraction': 6333, 'vectors': 2111, 'split': 1029, 'depth': 2}) 20685
+FormB17A3X1H1 21 Counter({'fraction': 3951, 'vectors': 1317, 'split': 1045, 'depth': 2}) 23398
+FormB17A3X1H2 38 Counter({'fraction': 7551, 'vectors': 2517, 'split': 1153, 'depth': 2}) 22653
+start FormB17 2026-12-16 02:10:50
+checked FormB17 431.77 309.68 20.16
+FormB19A1X0H0 47 Counter({'fraction': 7277, 'split': 3152, 'vectors': 2426, 'depth': 4}) 20242
+FormB19A1X0H1 10 Counter({'fraction': 1245, 'vectors': 415, 'split': 415, 'depth': 2}) 14317
+FormB19A1X0H2 0 Counter() 0
+FormB19A4X1H0 41 Counter({'fraction': 7278, 'vectors': 2426, 'split': 807, 'depth': 2}) 20933
+FormB19A4X1H1 9 Counter({'fraction': 1245, 'vectors': 415, 'depth': 1}) 16635
+FormB19A4X1H2 39 Counter({'fraction': 8520, 'vectors': 2840, 'split': 815, 'depth': 2}) 28542
+start FormB19 2026-12-16 02:18:04
+checked FormB19 248.27 203.54 9.73
+FormB21A1X0H0 12 Counter({'fraction': 374, 'split': 167, 'vectors': 125, 'depth': 4}) 3327
+FormB21A1X0H1 1 Counter({'fraction': 60, 'vectors': 20, 'split': 20, 'depth': 2}) 4754
+FormB21A1X0H2 0 Counter() 0
+FormB21A2X1H0 9 Counter({'fraction': 360, 'split': 158, 'vectors': 120, 'depth': 4}) 5245
+FormB21A2X1H1 4 Counter({'fraction': 114, 'vectors': 38, 'split': 19, 'depth': 2}) 3785
+FormB21A2X1H2 0 Counter() 0
+FormB21A3X0H0 8 Counter({'fraction': 276, 'split': 112, 'vectors': 92, 'depth': 4}) 4786
+FormB21A3X0H1 5 Counter({'fraction': 162, 'split': 79, 'vectors': 54, 'depth': 3}) 4998
+FormB21A3X0H2 0 Counter() 0
+FormB21A5X2H0 5 Counter({'fraction': 264, 'split': 154, 'vectors': 88, 'depth': 4}) 7153
+FormB21A5X2H1 6 Counter({'fraction': 264, 'split': 102, 'vectors': 88, 'depth': 4}) 5485
+FormB21A5X2H2 6 Counter({'fraction': 312, 'vectors': 104, 'split': 96, 'depth': 3}) 6426
+reuse FormB21
+FormB22A1X0H0 63 Counter({'fraction': 9344, 'split': 4327, 'vectors': 3115, 'depth': 4}) 15069
+FormB22A1X0H1 10 Counter({'fraction': 1434, 'vectors': 478, 'split': 478, 'depth': 2}) 17901
+FormB22A1X0H2 0 Counter() 0
+FormB22A2X0H0 52 Counter({'fraction': 8019, 'split': 3631, 'vectors': 2673, 'depth': 4}) 15802
+FormB22A2X0H1 18 Counter({'fraction': 2793, 'split': 1125, 'vectors': 931, 'depth': 3}) 19100
+FormB22A2X0H2 0 Counter() 0
+start FormB22 2026-12-16 02:22:15
+checked FormB22 345.93 187.66 11.92
+FormB23A1X0H0 48 Counter({'fraction': 7541, 'split': 3527, 'vectors': 2514, 'depth': 4}) 17249
+FormB23A1X0H1 8 Counter({'fraction': 1137, 'vectors': 379, 'split': 379, 'depth': 2}) 15031
+FormB23A1X0H2 0 Counter() 0
+FormB23A3X1H0 39 Counter({'fraction': 7533, 'vectors': 2511, 'split': 860, 'depth': 2}) 20709
+FormB23A3X1H1 9 Counter({'fraction': 1158, 'vectors': 386, 'split': 386, 'depth': 2}) 15034
+FormB23A3X1H2 39 Counter({'fraction': 8682, 'vectors': 2894, 'split': 1221, 'depth': 2}) 27191
+start FormB23 2026-12-16 02:28:03
+checked FormB23 228.98 188.86 7.93
+FormB26A1X0H0 42 Counter({'fraction': 5723, 'split': 2821, 'vectors': 1908, 'depth': 4}) 14590
+FormB26A1X0H1 6 Counter({'fraction': 816, 'vectors': 272, 'split': 272, 'depth': 2}) 15271
+FormB26A1X0H2 0 Counter() 0
+FormB26A2X0H0 36 Counter({'fraction': 4968, 'split': 2467, 'vectors': 1656, 'depth': 4}) 14146
+FormB26A2X0H1 11 Counter({'fraction': 1560, 'split': 628, 'vectors': 520, 'depth': 3}) 15034
+FormB26A2X0H2 0 Counter() 0
+FormB26A3X1H0 37 Counter({'fraction': 5730, 'vectors': 1910, 'split': 734, 'depth': 2}) 16437
+FormB26A3X1H1 7 Counter({'fraction': 816, 'vectors': 272, 'split': 272, 'depth': 2}) 13599
+FormB26A3X1H2 30 Counter({'fraction': 6471, 'vectors': 2157, 'split': 996, 'depth': 2}) 24352
+FormB26A5X2H0 30 Counter({'fraction': 4944, 'vectors': 1648, 'split': 816, 'depth': 2}) 18546
+FormB26A5X2H1 11 Counter({'fraction': 1545, 'vectors': 515, 'split': 165, 'depth': 2}) 16435
+FormB26A5X2H2 29 Counter({'fraction': 6483, 'vectors': 2161, 'split': 987, 'depth': 2}) 24526
+start FormB26 2026-12-16 02:31:56
+checked FormB26 424.87 329.64 18.64
+FormB29A1X0H0 41 Counter({'fraction': 5978, 'split': 3118, 'vectors': 1993, 'depth': 5}) 16296
+FormB29A1X0H1 7 Counter({'fraction': 828, 'vectors': 276, 'split': 276, 'depth': 2}) 13600
+FormB29A1X0H2 0 Counter() 0
+FormB29A2X1H0 40 Counter({'fraction': 6009, 'split': 3124, 'vectors': 2003, 'depth': 5}) 15523
+FormB29A2X1H1 10 Counter({'fraction': 1548, 'vectors': 516, 'split': 258, 'depth': 2}) 16181
+FormB29A2X1H2 0 Counter() 0
+FormB29A3X1H0 33 Counter({'fraction': 6018, 'vectors': 2006, 'split': 549, 'depth': 2}) 18790
+FormB29A3X1H1 11 Counter({'fraction': 1593, 'vectors': 531, 'split': 466, 'depth': 2}) 14794
+FormB29A3X1H2 26 Counter({'fraction': 5994, 'vectors': 1998, 'split': 480, 'depth': 2}) 30216
+FormB29A5X1H0 34 Counter({'fraction': 5997, 'vectors': 1999, 'split': 530, 'depth': 2}) 19254
+FormB29A5X1H1 7 Counter({'fraction': 780, 'vectors': 260, 'split': 194, 'depth': 2}) 14066
+FormB29A5X1H2 30 Counter({'fraction': 6774, 'vectors': 2258, 'split': 722, 'depth': 2}) 25930
+start FormB29 2026-12-16 02:39:05
+checked FormB29 413.37 320.19 18.26
+FormB30A1X0H0 14 Counter({'fraction': 872, 'split': 467, 'vectors': 291, 'depth': 5}) 7901
+FormB30A1X0H1 2 Counter({'fraction': 132, 'vectors': 44, 'split': 44, 'depth': 2}) 9298
+FormB30A1X0H2 0 Counter() 0
+FormB30A2X0H0 10 Counter({'fraction': 807, 'split': 430, 'vectors': 269, 'depth': 5}) 10310
+FormB30A2X0H1 3 Counter({'fraction': 216, 'split': 88, 'vectors': 72, 'depth': 3}) 9298
+FormB30A2X0H2 0 Counter() 0
+FormB30A3X0H0 8 Counter({'fraction': 696, 'split': 352, 'vectors': 232, 'depth': 5}) 9829
+FormB30A3X0H1 3 Counter({'fraction': 333, 'split': 158, 'vectors': 111, 'depth': 3}) 11709
+FormB30A3X0H2 0 Counter() 0
+FormB30A5X0H0 6 Counter({'fraction': 537, 'split': 208, 'vectors': 179, 'depth': 5}) 10271
+FormB30A5X0H1 4 Counter({'fraction': 483, 'split': 306, 'vectors': 161, 'depth': 4}) 13372
+FormB30A5X0H2 0 Counter() 0
+start FormB30 2026-12-16 02:45:59
+checked FormB30 87.36 57.93 6.01
+FormB31A1X0H0 34 Counter({'fraction': 4508, 'split': 2442, 'vectors': 1503, 'depth': 5}) 15557
+FormB31A1X0H1 6 Counter({'fraction': 564, 'vectors': 188, 'split': 188, 'depth': 2}) 13361
+FormB31A1X0H2 0 Counter() 0
+FormB31A5X2H0 29 Counter({'fraction': 4413, 'vectors': 1471, 'split': 217, 'depth': 2}) 18303
+FormB31A5X2H1 6 Counter({'fraction': 603, 'vectors': 201, 'split': 98, 'depth': 2}) 14049
+FormB31A5X2H2 24 Counter({'fraction': 5043, 'vectors': 1681, 'split': 323, 'depth': 2}) 23071
+start FormB31 2026-12-16 02:47:28
+checked FormB31 184.64 129.96 8.41
+start PartitionForms5 2026-12-16 02:50:33
+checked PartitionForms5 11.98 1.56 2.64

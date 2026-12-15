@@ -1,0 +1,1 @@
+'Erdos364.Finite.block2' depends on axioms: [propext, Classical.choice, Quot.sound]

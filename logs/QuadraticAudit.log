@@ -1,0 +1,23 @@
+'Erdos364.Relative.stable_of_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.rows_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.make_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.fee_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.point_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.integralRad_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Erdos364.Relative.SpectralInequality : Prop :=
+∀ {F E : Type} [inst : Field F] [inst_1 : NumberField F] [inst_2 : Field E] [inst_3 : NumberField E]
+  [inst_4 : Algebra F E] [IsGalois ℚ E] [NumberField.IsTotallyComplex E] [IsGalois F E] (s : Relative.Input F E),
+  s.Bound
+def Erdos364.Relative.Input.Bound : {F E : Type} →
+  [inst : Field F] →
+    [inst_1 : NumberField F] →
+      [inst_2 : Field E] → [inst_3 : NumberField E] → [inst_4 : Algebra F E] → Relative.Input F E → Prop :=
+fun {F E} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] s =>
+  ∑ᶠ (v : OAI.NumberTheory.Transcendence.Arith.FinPlace E),
+      v.place.weight * ((s.flag v).psi + 2 * Relative.band.width * s.δ v - 2 * (s.flag v).w * s.S v) ≤
+    Relative.band.width * (s.j + Relative.band.len + Relative.Input.D E + Real.log 12 + 4 * Score.theta)
+Erdos364.Relative.conditional (spec : Relative.SpectralInequality) (hc : Sieve.FineCensus 32736) :
+  ¬∃ n, n.Powerful ∧ (n + 1).Powerful ∧ (n + 2).Powerful

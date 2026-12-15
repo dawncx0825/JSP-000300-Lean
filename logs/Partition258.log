@@ -1,0 +1,2 @@
+'Erdos364.Finite.block258' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Finite.block258 (budget : Erdos364.Three.Budget) : Erdos364.Finite.Block 258 270

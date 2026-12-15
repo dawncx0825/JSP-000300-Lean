@@ -1,0 +1,478 @@
+group 300 400 stride 10 2026-12-16 00:48:06
+start SieveHeads300Part 2026-12-16 00:48:07
+finish SieveHeads300Part 0 405.818 171.59 41.51
+start SieveHeads310Part 2026-12-16 00:54:53
+finish SieveHeads310Part 0 50.403 32.01 4.2
+start SieveHeads320Part 2026-12-16 00:55:44
+finish SieveHeads320Part -15 141.489 77.35 12.74
+Inspect logs/sieveHeads320Part.log
+group 300 400 stride 10 2026-12-16 00:58:40
+skip SieveHeads300Part
+skip SieveHeads310Part
+start SieveHeads320Part 2026-12-16 00:58:42
+finish SieveHeads320Part 0 47.601 21.8 5.12
+start SieveHeads330Part 2026-12-16 00:59:31
+finish SieveHeads330Part 0 35.52 20.97 3.74
+start SieveHeads340Part 2026-12-16 01:00:07
+finish SieveHeads340Part 0 48.374 23.03 5.21
+start SieveHeads350Part 2026-12-16 01:00:56
+finish SieveHeads350Part 0 30.687 20.46 2.78
+start SieveHeads360Part 2026-12-16 01:01:27
+finish SieveHeads360Part 0 49.401 15.97 5.17
+start SieveHeads370Part 2026-12-16 01:02:18
+finish SieveHeads370Part 0 61.641 28.06 7.0
+start SieveHeads380Part 2026-12-16 01:03:20
+finish SieveHeads380Part 0 57.017 23.7 5.94
+start SieveHeads390Part 2026-12-16 01:04:18
+finish SieveHeads390Part 0 30.72 20.02 3.56
+start SieveHeads300 2026-12-16 01:04:49
+finish SieveHeads300 0 26.148 1.53 4.19
+checked 300 400 2026-12-16 01:05:15
+group 400 500 stride 10 2026-12-16 01:05:15
+start SieveHeads400Part 2026-12-16 01:05:16
+finish SieveHeads400Part 0 44.53 23.96 4.71
+start SieveHeads410Part 2026-12-16 01:06:01
+finish SieveHeads410Part 0 31.973 21.0 3.48
+start SieveHeads420Part 2026-12-16 01:06:33
+finish SieveHeads420Part 0 23.31 12.67 2.98
+start SieveHeads430Part 2026-12-16 01:06:58
+finish SieveHeads430Part 0 60.687 27.06 6.01
+start SieveHeads440Part 2026-12-16 01:07:59
+finish SieveHeads440Part 0 49.633 21.09 4.52
+start SieveHeads450Part 2026-12-16 01:08:49
+finish SieveHeads450Part 0 32.343 19.88 3.54
+start SieveHeads460Part 2026-12-16 01:09:22
+finish SieveHeads460Part 0 51.042 22.31 5.16
+start SieveHeads470Part 2026-12-16 01:10:14
+finish SieveHeads470Part 0 24.025 15.89 2.94
+start SieveHeads480Part 2026-12-16 01:10:38
+finish SieveHeads480Part 0 35.874 17.06 4.26
+start SieveHeads490Part 2026-12-16 01:11:15
+finish SieveHeads490Part 0 40.103 21.33 4.35
+start SieveHeads400 2026-12-16 01:11:55
+finish SieveHeads400 0 8.601 1.42 2.46
+checked 400 500 2026-12-16 01:12:04
+group 500 600 stride 10 2026-12-16 01:12:04
+start SieveHeads500Part 2026-12-16 01:12:04
+finish SieveHeads500Part 0 29.374 20.37 3.41
+start SieveHeads510Part 2026-12-16 01:12:34
+finish SieveHeads510Part 0 32.179 16.35 4.14
+start SieveHeads520Part 2026-12-16 01:13:07
+finish SieveHeads520Part 0 28.784 14.63 3.88
+start SieveHeads530Part 2026-12-16 01:13:36
+finish SieveHeads530Part 0 41.412 13.69 4.79
+start SieveHeads540Part 2026-12-16 01:14:18
+finish SieveHeads540Part 0 50.938 16.65 5.48
+start SieveHeads550Part 2026-12-16 01:15:09
+finish SieveHeads550Part 0 42.625 18.78 4.79
+start SieveHeads560Part 2026-12-16 01:15:52
+finish SieveHeads560Part 0 32.307 19.45 3.74
+start SieveHeads570Part 2026-12-16 01:16:25
+finish SieveHeads570Part 0 69.917 12.52 8.6
+start SieveHeads580Part 2026-12-16 01:17:36
+finish SieveHeads580Part 0 83.85 19.18 8.1
+start SieveHeads590Part 2026-12-16 01:19:00
+finish SieveHeads590Part 0 51.962 17.24 5.46
+start SieveHeads500 2026-12-16 01:19:52
+finish SieveHeads500 0 66.905 1.7 7.86
+checked 500 600 2026-12-16 01:20:59
+group 600 700 stride 20 2026-12-16 01:20:59
+start SieveHeads600Part 2026-12-16 01:21:01
+finish SieveHeads600Part 0 61.829 33.66 7.1
+start SieveHeads620Part 2026-12-16 01:22:03
+finish SieveHeads620Part 0 54.611 29.52 5.62
+start SieveHeads640Part 2026-12-16 01:22:59
+finish SieveHeads640Part 0 135.107 36.51 14.04
+start SieveHeads660Part 2026-12-16 01:25:16
+finish SieveHeads660Part 0 109.483 36.14 10.57
+start SieveHeads680Part 2026-12-16 01:27:06
+finish SieveHeads680Part 0 62.199 29.39 6.23
+start SieveHeads600 2026-12-16 01:28:09
+finish SieveHeads600 0 12.271 1.57 2.68
+checked 600 700 2026-12-16 01:28:21
+group 700 800 stride 20 2026-12-16 01:28:21
+start SieveHeads700Part 2026-12-16 01:28:23
+finish SieveHeads700Part 0 69.604 34.07 6.32
+start SieveHeads720Part 2026-12-16 01:29:33
+finish SieveHeads720Part 0 51.184 26.81 5.44
+start SieveHeads740Part 2026-12-16 01:30:25
+finish SieveHeads740Part 0 52.399 31.59 5.12
+start SieveHeads760Part 2026-12-16 01:31:19
+finish SieveHeads760Part 0 57.87 30.64 4.99
+start SieveHeads780Part 2026-12-16 01:32:17
+finish SieveHeads780Part 0 64.008 31.14 5.78
+start SieveHeads700 2026-12-16 01:33:21
+finish SieveHeads700 0 6.888 1.58 2.15
+checked 700 800 2026-12-16 01:33:28
+group 800 900 stride 20 2026-12-16 01:33:28
+start SieveHeads800Part 2026-12-16 01:33:29
+finish SieveHeads800Part 0 63.358 28.73 5.54
+start SieveHeads820Part 2026-12-16 01:34:34
+finish SieveHeads820Part 0 64.561 25.49 5.64
+start SieveHeads840Part 2026-12-16 01:35:40
+finish SieveHeads840Part 0 68.153 21.12 5.66
+start SieveHeads860Part 2026-12-16 01:36:49
+finish SieveHeads860Part 0 80.161 26.45 6.88
+start SieveHeads880Part 2026-12-16 01:38:11
+finish SieveHeads880Part 0 94.244 25.91 10.83
+start SieveHeads800 2026-12-16 01:39:45
+finish SieveHeads800 0 4.008 1.17 1.35
+checked 800 900 2026-12-16 01:39:49
+group 900 1000 stride 20 2026-12-16 01:39:49
+start SieveHeads900Part 2026-12-16 01:39:50
+finish SieveHeads900Part 0 33.542 21.8 3.41
+start SieveHeads920Part 2026-12-16 01:40:25
+finish SieveHeads920Part 0 36.335 19.77 3.17
+start SieveHeads940Part 2026-12-16 01:41:02
+finish SieveHeads940Part 0 46.073 25.3 4.79
+start SieveHeads960Part 2026-12-16 01:41:49
+finish SieveHeads960Part 0 45.629 25.57 5.33
+start SieveHeads980Part 2026-12-16 01:42:35
+finish SieveHeads980Part 0 58.854 27.32 5.23
+start SieveHeads900 2026-12-16 01:43:34
+finish SieveHeads900 0 8.385 1.56 2.34
+checked 900 1000 2026-12-16 01:43:43
+group 1000 1100 stride 20 2026-12-16 01:43:43
+start SieveHeads1000Part 2026-12-16 01:43:45
+finish SieveHeads1000Part 0 63.287 26.43 5.31
+start SieveHeads1020Part 2026-12-16 01:44:49
+finish SieveHeads1020Part 0 60.612 23.54 5.83
+start SieveHeads1040Part 2026-12-16 01:45:51
+finish SieveHeads1040Part 0 66.849 24.58 6.66
+start SieveHeads1060Part 2026-12-16 01:46:59
+finish SieveHeads1060Part 0 61.107 22.76 6.24
+start SieveHeads1080Part 2026-12-16 01:48:01
+finish SieveHeads1080Part 0 54.91 24.76 5.0
+start SieveHeads1000 2026-12-16 01:48:56
+finish SieveHeads1000 0 21.291 1.36 2.74
+checked 1000 1100 2026-12-16 01:49:17
+group 1100 1200 stride 20 2026-12-16 01:49:17
+start SieveHeads1100Part 2026-12-16 01:49:18
+finish SieveHeads1100Part 0 41.305 22.95 3.83
+start SieveHeads1120Part 2026-12-16 01:50:00
+finish SieveHeads1120Part 0 36.659 21.58 3.67
+start SieveHeads1140Part 2026-12-16 01:50:37
+finish SieveHeads1140Part 0 50.01 23.04 5.57
+start SieveHeads1160Part 2026-12-16 01:51:28
+finish SieveHeads1160Part 0 29.739 18.51 3.54
+start SieveHeads1180Part 2026-12-16 01:51:59
+finish SieveHeads1180Part 0 39.345 21.74 3.84
+start SieveHeads1100 2026-12-16 01:52:38
+finish SieveHeads1100 0 7.761 1.41 2.31
+checked 1100 1200 2026-12-16 01:52:46
+group 1200 1300 stride 20 2026-12-16 01:52:46
+start SieveHeads1200Part 2026-12-16 01:52:46
+finish SieveHeads1200Part 0 40.563 20.5 4.49
+start SieveHeads1220Part 2026-12-16 01:53:28
+finish SieveHeads1220Part 0 29.41 20.13 3.38
+start SieveHeads1240Part 2026-12-16 01:53:58
+finish SieveHeads1240Part 0 28.411 19.69 3.29
+start SieveHeads1260Part 2026-12-16 01:54:26
+finish SieveHeads1260Part 0 43.732 20.39 3.88
+start SieveHeads1280Part 2026-12-16 01:55:11
+finish SieveHeads1280Part 0 29.024 21.28 3.55
+start SieveHeads1200 2026-12-16 01:55:40
+finish SieveHeads1200 0 3.235 1.19 1.54
+checked 1200 1300 2026-12-16 01:55:43
+group 1300 1400 stride 20 2026-12-16 01:55:43
+start SieveHeads1300Part 2026-12-16 01:55:44
+finish SieveHeads1300Part 0 29.199 21.0 3.44
+start SieveHeads1320Part 2026-12-16 01:56:13
+finish SieveHeads1320Part 0 23.992 16.77 2.92
+start SieveHeads1340Part 2026-12-16 01:56:38
+finish SieveHeads1340Part 0 31.244 19.84 4.11
+start SieveHeads1360Part 2026-12-16 01:57:09
+finish SieveHeads1360Part 0 34.177 18.79 3.83
+start SieveHeads1380Part 2026-12-16 01:57:44
+finish SieveHeads1380Part 0 30.354 21.19 3.25
+start SieveHeads1300 2026-12-16 01:58:14
+finish SieveHeads1300 0 4.493 1.28 1.89
+checked 1300 1400 2026-12-16 01:58:19
+group 1400 1500 stride 20 2026-12-16 01:58:19
+start SieveHeads1400Part 2026-12-16 01:58:20
+finish SieveHeads1400Part 0 27.961 19.49 3.26
+start SieveHeads1420Part 2026-12-16 01:58:48
+finish SieveHeads1420Part 0 31.43 19.21 3.89
+start SieveHeads1440Part 2026-12-16 01:59:20
+finish SieveHeads1440Part 0 18.647 15.16 2.47
+start SieveHeads1460Part 2026-12-16 01:59:39
+finish SieveHeads1460Part 0 16.755 14.21 2.28
+start SieveHeads1480Part 2026-12-16 01:59:56
+finish SieveHeads1480Part 0 20.86 18.5 2.2
+start SieveHeads1400 2026-12-16 02:00:17
+finish SieveHeads1400 0 2.465 1.1 1.19
+checked 1400 1500 2026-12-16 02:00:20
+group 1500 1600 stride 20 2026-12-16 02:00:20
+start SieveHeads1500Part 2026-12-16 02:00:20
+finish SieveHeads1500Part 0 19.3 16.38 2.06
+start SieveHeads1520Part 2026-12-16 02:00:40
+finish SieveHeads1520Part 0 16.967 14.86 1.92
+start SieveHeads1540Part 2026-12-16 02:00:57
+finish SieveHeads1540Part 0 24.568 17.8 2.54
+start SieveHeads1560Part 2026-12-16 02:01:22
+finish SieveHeads1560Part 0 27.922 17.56 2.84
+start SieveHeads1580Part 2026-12-16 02:01:50
+finish SieveHeads1580Part 0 26.376 17.91 3.36
+start SieveHeads1500 2026-12-16 02:02:17
+finish SieveHeads1500 0 3.67 1.22 1.69
+checked 1500 1600 2026-12-16 02:02:20
+group 1600 1700 stride 20 2026-12-16 02:02:20
+start SieveHeads1600Part 2026-12-16 02:02:21
+finish SieveHeads1600Part 0 27.924 21.19 3.08
+start SieveHeads1620Part 2026-12-16 02:02:49
+finish SieveHeads1620Part 0 26.791 18.16 3.47
+start SieveHeads1640Part 2026-12-16 02:03:17
+finish SieveHeads1640Part 0 32.08 18.07 3.84
+start SieveHeads1660Part 2026-12-16 02:03:49
+finish SieveHeads1660Part 0 24.394 16.55 3.48
+start SieveHeads1680Part 2026-12-16 02:04:14
+finish SieveHeads1680Part 0 20.342 14.94 2.54
+start SieveHeads1600 2026-12-16 02:04:34
+finish SieveHeads1600 0 8.474 1.37 2.37
+checked 1600 1700 2026-12-16 02:04:43
+group 1700 1800 stride 20 2026-12-16 02:04:43
+start SieveHeads1700Part 2026-12-16 02:04:43
+finish SieveHeads1700Part 0 23.981 16.17 3.08
+start SieveHeads1720Part 2026-12-16 02:05:08
+finish SieveHeads1720Part 0 28.42 18.91 2.95
+start SieveHeads1740Part 2026-12-16 02:05:37
+finish SieveHeads1740Part 0 29.575 18.56 3.57
+start SieveHeads1760Part 2026-12-16 02:06:06
+finish SieveHeads1760Part 0 24.866 17.68 2.58
+start SieveHeads1780Part 2026-12-16 02:06:32
+finish SieveHeads1780Part 0 26.995 18.06 2.67
+start SieveHeads1700 2026-12-16 02:06:59
+finish SieveHeads1700 0 4.841 1.37 1.59
+checked 1700 1800 2026-12-16 02:07:04
+group 1800 1900 stride 25 2026-12-16 02:07:04
+start SieveHeads1800Part 2026-12-16 02:07:04
+finish SieveHeads1800Part 0 28.258 20.16 2.79
+start SieveHeads1825Part 2026-12-16 02:07:33
+finish SieveHeads1825Part 0 29.649 19.72 3.43
+start SieveHeads1850Part 2026-12-16 02:08:03
+finish SieveHeads1850Part 0 30.789 18.96 3.59
+start SieveHeads1875Part 2026-12-16 02:08:34
+finish SieveHeads1875Part 0 38.926 22.72 4.45
+start SieveHeads1800 2026-12-16 02:09:13
+finish SieveHeads1800 0 3.649 1.16 1.46
+checked 1800 1900 2026-12-16 02:09:17
+group 1900 2000 stride 25 2026-12-16 02:09:17
+start SieveHeads1900Part 2026-12-16 02:09:18
+finish SieveHeads1900Part 0 21.757 18.18 2.48
+start SieveHeads1925Part 2026-12-16 02:09:40
+finish SieveHeads1925Part 0 22.528 19.44 2.55
+start SieveHeads1950Part 2026-12-16 02:10:03
+finish SieveHeads1950Part 0 21.146 17.77 2.14
+start SieveHeads1975Part 2026-12-16 02:10:24
+finish SieveHeads1975Part 0 25.596 20.17 2.74
+start SieveHeads1900 2026-12-16 02:10:50
+finish SieveHeads1900 0 2.97 1.22 1.19
+checked 1900 2000 2026-12-16 02:10:53
+group 2000 2100 stride 25 2026-12-16 02:10:53
+start SieveHeads2000Part 2026-12-16 02:10:54
+finish SieveHeads2000Part 0 23.939 16.34 2.74
+start SieveHeads2025Part 2026-12-16 02:11:18
+finish SieveHeads2025Part 0 44.828 20.98 4.34
+start SieveHeads2050Part 2026-12-16 02:12:03
+finish SieveHeads2050Part 0 26.264 18.07 2.72
+start SieveHeads2075Part 2026-12-16 02:12:30
+finish SieveHeads2075Part 0 40.222 22.83 3.95
+start SieveHeads2000 2026-12-16 02:13:11
+finish SieveHeads2000 0 10.789 1.58 2.28
+checked 2000 2100 2026-12-16 02:13:21
+group 2100 2200 stride 25 2026-12-16 02:13:21
+start SieveHeads2100Part 2026-12-16 02:13:22
+finish SieveHeads2100Part 0 28.408 19.52 3.0
+start SieveHeads2125Part 2026-12-16 02:13:51
+finish SieveHeads2125Part 0 38.698 22.62 3.91
+start SieveHeads2150Part 2026-12-16 02:14:31
+finish SieveHeads2150Part 0 36.951 20.35 4.67
+start SieveHeads2175Part 2026-12-16 02:15:08
+finish SieveHeads2175Part 0 27.013 18.76 3.08
+start SieveHeads2100 2026-12-16 02:15:35
+finish SieveHeads2100 0 7.787 1.46 2.36
+checked 2100 2200 2026-12-16 02:15:43
+group 2200 2300 stride 25 2026-12-16 02:15:43
+start SieveHeads2200Part 2026-12-16 02:15:43
+finish SieveHeads2200Part 0 34.378 18.76 3.81
+start SieveHeads2225Part 2026-12-16 02:16:18
+finish SieveHeads2225Part 0 28.211 20.7 3.28
+start SieveHeads2250Part 2026-12-16 02:16:47
+finish SieveHeads2250Part 0 32.39 18.71 4.19
+start SieveHeads2275Part 2026-12-16 02:17:20
+finish SieveHeads2275Part 0 32.523 19.37 3.89
+start SieveHeads2200 2026-12-16 02:17:52
+finish SieveHeads2200 0 4.477 1.41 1.95
+checked 2200 2300 2026-12-16 02:17:57
+group 2300 2400 stride 25 2026-12-16 02:17:57
+start SieveHeads2300Part 2026-12-16 02:17:57
+finish SieveHeads2300Part 0 26.099 18.28 2.83
+start SieveHeads2325Part 2026-12-16 02:18:24
+finish SieveHeads2325Part 0 35.88 19.93 4.31
+start SieveHeads2350Part 2026-12-16 02:19:00
+finish SieveHeads2350Part 0 19.605 16.29 2.26
+start SieveHeads2375Part 2026-12-16 02:19:20
+finish SieveHeads2375Part 0 18.87 16.88 2.02
+start SieveHeads2300 2026-12-16 02:19:39
+finish SieveHeads2300 0 2.061 0.99 1.02
+checked 2300 2400 2026-12-16 02:19:41
+group 2400 2500 stride 25 2026-12-16 02:19:41
+start SieveHeads2400Part 2026-12-16 02:19:41
+finish SieveHeads2400Part 0 17.821 15.22 2.14
+start SieveHeads2425Part 2026-12-16 02:20:00
+finish SieveHeads2425Part 0 23.299 18.91 2.5
+start SieveHeads2450Part 2026-12-16 02:20:23
+finish SieveHeads2450Part 0 33.084 20.01 3.81
+start SieveHeads2475Part 2026-12-16 02:20:57
+finish SieveHeads2475Part 0 27.581 18.51 3.14
+start SieveHeads2400 2026-12-16 02:21:24
+finish SieveHeads2400 0 5.154 1.45 1.8
+checked 2400 2500 2026-12-16 02:21:30
+group 2500 2600 stride 25 2026-12-16 02:21:30
+start SieveHeads2500Part 2026-12-16 02:21:30
+finish SieveHeads2500Part 0 26.421 19.14 2.96
+start SieveHeads2525Part 2026-12-16 02:21:57
+finish SieveHeads2525Part 0 27.817 18.6 3.34
+start SieveHeads2550Part 2026-12-16 02:22:25
+finish SieveHeads2550Part 0 36.937 19.04 4.03
+start SieveHeads2575Part 2026-12-16 02:23:03
+finish SieveHeads2575Part 0 52.697 18.09 5.95
+start SieveHeads2500 2026-12-16 02:23:56
+finish SieveHeads2500 0 10.294 1.55 2.4
+checked 2500 2600 2026-12-16 02:24:06
+group 2600 2700 stride 25 2026-12-16 02:24:06
+start SieveHeads2600Part 2026-12-16 02:24:07
+finish SieveHeads2600Part 0 46.472 20.33 4.28
+start SieveHeads2625Part 2026-12-16 02:24:54
+finish SieveHeads2625Part 0 48.03 18.11 3.88
+start SieveHeads2650Part 2026-12-16 02:25:43
+finish SieveHeads2650Part 0 35.83 17.92 3.11
+start SieveHeads2675Part 2026-12-16 02:26:19
+finish SieveHeads2675Part 0 39.146 18.81 3.81
+start SieveHeads2600 2026-12-16 02:26:58
+finish SieveHeads2600 0 12.932 1.71 2.94
+checked 2600 2700 2026-12-16 02:27:11
+group 2700 2800 stride 25 2026-12-16 02:27:11
+start SieveHeads2700Part 2026-12-16 02:27:12
+finish SieveHeads2700Part 0 30.497 18.43 3.12
+start SieveHeads2725Part 2026-12-16 02:27:43
+finish SieveHeads2725Part 0 21.205 18.19 1.91
+start SieveHeads2750Part 2026-12-16 02:28:04
+finish SieveHeads2750Part 0 16.642 14.45 2.01
+start SieveHeads2775Part 2026-12-16 02:28:22
+finish SieveHeads2775Part 0 16.852 14.3 2.05
+start SieveHeads2700 2026-12-16 02:28:38
+finish SieveHeads2700 0 3.315 1.02 1.22
+checked 2700 2800 2026-12-16 02:28:42
+group 2800 2900 stride 25 2026-12-16 02:28:42
+start SieveHeads2800Part 2026-12-16 02:28:42
+finish SieveHeads2800Part 0 15.577 13.99 1.89
+start SieveHeads2825Part 2026-12-16 02:28:58
+finish SieveHeads2825Part 0 21.981 17.26 2.33
+start SieveHeads2850Part 2026-12-16 02:29:20
+finish SieveHeads2850Part 0 19.807 16.3 1.92
+start SieveHeads2875Part 2026-12-16 02:29:41
+finish SieveHeads2875Part 0 22.085 15.41 2.37
+start SieveHeads2800 2026-12-16 02:30:03
+finish SieveHeads2800 0 3.399 1.21 1.36
+checked 2800 2900 2026-12-16 02:30:06
+group 2900 3000 stride 25 2026-12-16 02:30:06
+start SieveHeads2900Part 2026-12-16 02:30:07
+finish SieveHeads2900Part 0 21.325 17.05 2.42
+start SieveHeads2925Part 2026-12-16 02:30:28
+finish SieveHeads2925Part 0 25.827 16.88 3.53
+start SieveHeads2950Part 2026-12-16 02:30:55
+finish SieveHeads2950Part 0 31.625 19.22 3.82
+start SieveHeads2975Part 2026-12-16 02:31:27
+finish SieveHeads2975Part 0 25.772 16.21 2.88
+start SieveHeads2900 2026-12-16 02:31:52
+finish SieveHeads2900 0 6.752 1.47 2.02
+checked 2900 3000 2026-12-16 02:31:59
+group 3000 3100 stride 50 2026-12-16 02:31:59
+start SieveHeads3000Part 2026-12-16 02:32:00
+finish SieveHeads3000Part 0 52.031 39.84 4.75
+start SieveHeads3050Part 2026-12-16 02:32:53
+finish SieveHeads3050Part 0 47.189 36.64 4.48
+start SieveHeads3000 2026-12-16 02:33:40
+finish SieveHeads3000 0 3.294 1.24 1.39
+checked 3000 3100 2026-12-16 02:33:44
+group 3100 3200 stride 50 2026-12-16 02:33:44
+start SieveHeads3100Part 2026-12-16 02:33:45
+finish SieveHeads3100Part 0 53.686 38.98 4.98
+start SieveHeads3150Part 2026-12-16 02:34:39
+finish SieveHeads3150Part 0 49.107 35.64 4.82
+start SieveHeads3100 2026-12-16 02:35:28
+finish SieveHeads3100 0 3.987 1.38 1.61
+checked 3100 3200 2026-12-16 02:35:32
+group 3200 3300 stride 50 2026-12-16 02:35:32
+start SieveHeads3200Part 2026-12-16 02:35:33
+finish SieveHeads3200Part 0 52.883 37.32 4.45
+start SieveHeads3250Part 2026-12-16 02:36:27
+finish SieveHeads3250Part 0 56.343 37.44 5.86
+start SieveHeads3200 2026-12-16 02:37:23
+finish SieveHeads3200 0 3.411 1.24 1.42
+checked 3200 3300 2026-12-16 02:37:26
+group 3300 3400 stride 50 2026-12-16 02:37:26
+start SieveHeads3300Part 2026-12-16 02:37:27
+finish SieveHeads3300Part 0 48.042 37.49 4.41
+start SieveHeads3350Part 2026-12-16 02:38:16
+finish SieveHeads3350Part 0 59.268 36.13 5.38
+start SieveHeads3300 2026-12-16 02:39:15
+finish SieveHeads3300 0 8.984 1.38 2.18
+checked 3300 3400 2026-12-16 02:39:24
+group 3400 3500 stride 50 2026-12-16 02:39:24
+start SieveHeads3400Part 2026-12-16 02:39:25
+finish SieveHeads3400Part 0 46.219 35.08 5.22
+start SieveHeads3450Part 2026-12-16 02:40:12
+finish SieveHeads3450Part 0 52.608 36.65 5.45
+start SieveHeads3400 2026-12-16 02:41:05
+finish SieveHeads3400 0 5.027 1.31 1.69
+checked 3400 3500 2026-12-16 02:41:10
+group 3500 3600 stride 50 2026-12-16 02:41:10
+start SieveHeads3500Part 2026-12-16 02:41:11
+finish SieveHeads3500Part 0 45.56 35.93 4.12
+start SieveHeads3550Part 2026-12-16 02:41:57
+finish SieveHeads3550Part 0 42.201 33.99 3.65
+start SieveHeads3500 2026-12-16 02:42:40
+finish SieveHeads3500 0 3.197 1.15 1.25
+checked 3500 3600 2026-12-16 02:42:43
+group 3600 3700 stride 50 2026-12-16 02:42:43
+start SieveHeads3600Part 2026-12-16 02:42:43
+finish SieveHeads3600Part 0 38.852 32.63 3.57
+start SieveHeads3650Part 2026-12-16 02:43:23
+finish SieveHeads3650Part 0 45.724 35.32 4.73
+start SieveHeads3600 2026-12-16 02:44:09
+finish SieveHeads3600 0 14.24 1.47 2.94
+checked 3600 3700 2026-12-16 02:44:23
+group 3700 3800 stride 50 2026-12-16 02:44:23
+start SieveHeads3700Part 2026-12-16 02:44:24
+finish SieveHeads3700Part 0 52.736 36.16 5.29
+start SieveHeads3750Part 2026-12-16 02:45:18
+finish SieveHeads3750Part 0 51.503 35.29 4.99
+start SieveHeads3700 2026-12-16 02:46:09
+finish SieveHeads3700 0 12.119 1.59 3.0
+checked 3700 3800 2026-12-16 02:46:21
+group 3800 3900 stride 50 2026-12-16 02:46:21
+start SieveHeads3800Part 2026-12-16 02:46:22
+finish SieveHeads3800Part 0 63.071 38.68 6.12
+start SieveHeads3850Part 2026-12-16 02:47:26
+finish SieveHeads3850Part 0 50.67 36.53 5.1
+start SieveHeads3800 2026-12-16 02:48:16
+finish SieveHeads3800 0 18.682 1.56 3.29
+checked 3800 3900 2026-12-16 02:48:35
+group 3900 4000 stride 50 2026-12-16 02:48:35
+start SieveHeads3900Part 2026-12-16 02:48:36
+finish SieveHeads3900Part 0 57.164 36.45 4.31
+start SieveHeads3950Part 2026-12-16 02:49:34
+finish SieveHeads3950Part 0 46.52 33.79 4.85
+start SieveHeads3900 2026-12-16 02:50:20
+finish SieveHeads3900 0 4.613 1.39 1.95
+checked 3900 4000 2026-12-16 02:50:25
+group 4000 4096 stride 50 2026-12-16 02:50:25
+start SieveHeads4000Part 2026-12-16 02:50:26
+finish SieveHeads4000Part 0 61.378 35.96 5.76
+start SieveHeads4050Part 2026-12-16 02:51:28
+finish SieveHeads4050Part 0 51.677 31.15 6.0
+start SieveHeads4000 2026-12-16 02:52:20
+finish SieveHeads4000 0 4.738 1.31 1.73
+checked 4000 4096 2026-12-16 02:52:25

@@ -1,0 +1,19 @@
+'Erdos364.Fraction.B2.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+       27.61 real         1.61 user         4.90 sys
+          2369323008  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              176705  page reclaims
+               93063  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               20858  voluntary context switches
+              174898  involuntary context switches
+         23478610697  instructions retired
+         20063915642  cycles elapsed
+           403823616  peak memory footprint

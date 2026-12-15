@@ -1,0 +1,21 @@
+'Erdos364.Sieve.Approx.Band.ThreeHead.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 12.88
+user 3.25
+sys 2.82
+          2318729216  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              202671  page reclaims
+               26522  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 393  voluntary context switches
+               92538  involuntary context switches
+         30156649158  instructions retired
+         17996102853  cycles elapsed
+           497592608  peak memory footprint

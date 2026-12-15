@@ -1,0 +1,70 @@
+def OAI.NumberTheory.Beal.Spectral.SpectralInequality : Prop :=
+∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] [IsGalois ℚ K] [NumberField.IsTotallyComplex K]
+  (s : Spectral.Input K), s.Bound
+def OAI.NumberTheory.Beal.Spectral.Input.Bound : {K : Type} →
+  [inst : Field K] → [inst_1 : NumberField K] → Spectral.Input K → Prop :=
+fun {K} [Field K] [NumberField K] s =>
+  ∑ᶠ (v : OAI.NumberTheory.Transcendence.Arith.FinPlace K),
+      v.place.weight * ((s.flag v).psi s.band + 2 * s.band.width * s.δ v - (s.flag v).w * s.S v) ≤
+    s.band.width * (s.j + 2 * s.band.len + 4 * Spectral.theta s.band)
+OAI.NumberTheory.Beal.Spectral.Flag.mat (self : Spectral.Flag) : Matrix (Fin 2) (Fin 2) ℤ
+def OAI.NumberTheory.Beal.Cyclic.LocalBridge : Prop :=
+∀ (s : Cyclic.Shape) (p : Nat.Primes) (q : ℝ) (hq : 1 < q) (w z t : PadicAlgCl ↑p) (d : ℝ),
+  s.Root w →
+    z ^ s.n = t →
+      t ≠ 0 →
+        t ≠ 1 →
+          t ≠ -1 →
+            s.Local p q t d →
+              s.corr w z ≤ s.vd ↑p * Real.log ↑↑p ∧
+                ∃ F,
+                  F.FitsLocal (s.row w z) ∧
+                    Cyclic.Credible F (s.penalty F) q hq (d * Real.log ↑↑p - 2 * s.corr w z) ∧
+                      (0 < F.w → F.cross (s.row w z) ≠ 0) ∧
+                        (↑p ≠ s.n → ‖t - 1‖ = 1 → ‖t + 1‖ = 1 → d ≤ 0 ∧ (d = 0 → F.Null))
+def OAI.NumberTheory.Beal.Cyclic.Global : Cyclic.LocalPred → Prop :=
+fun Local =>
+  ∀ (s : Cyclic.Shape) (w : Cyclic.Qbar) (R : Finset Cyclic.Qbar) {ι : Type} [inst : Fintype ι] [Nonempty ι]
+    (a b : ι → Cyclic.Qbar) (q A : ℝ) (g cap : Nat.Primes → ℝ),
+    s.Root w →
+      Cyclic.inverseStable w R →
+        (∀ t ∈ R, t ≠ 0 ∧ t ≠ 1 ∧ t ≠ -1) →
+          (∀ (i : ι), a i / b i ∈ R) →
+            1 < q →
+              Function.HasFiniteSupport g →
+                Function.HasFiniteSupport cap →
+                  (∀ (i : ι) (σ : Cyclic.Qbar →+* ℂ), Real.log (‖σ (a i)‖ ^ (2 / ↑s.n) + ‖σ (b i)‖ ^ (2 / ↑s.n)) ≤ A) →
+                    (∀ (p : Nat.Primes) (σ : Cyclic.Qbar →+* PadicAlgCl ↑p),
+                        ∃ d,
+                          (∀ (i : ι), Local s p q (σ (a i) / σ (b i)) (d i) ∧ s.padMin (σ (a i)) (σ (b i)) ≤ cap p) ∧
+                            ↑(Fintype.card ι) * g p ≤ ∑ i, (d i + s.padMin (σ (a i)) (σ (b i)))) →
+                      9 + Cyclic.primeSum cap ≤ A →
+                        Cyclic.primeSum g ≤ A + s.delta + max 0 (Real.log (↑s.n * ↑R.card / 2) + Cyclic.budget q)
+structure OAI.NumberTheory.Beal.Cyclic.RationalBounds : Prop
+number of parameters: 0
+fields:
+  OAI.NumberTheory.Beal.Cyclic.RationalBounds.c4_lt : ∀ {T U V : ℕ},
+      PrimitiveSum T U V → Full 4 T → Full 4 U → Full 4 V → max T (max U V) < 2 ^ 74
+  OAI.NumberTheory.Beal.Cyclic.RationalBounds.c6 : ∀ {T U V : ℕ},
+      PrimitiveSum T U V →
+        Full 3 T →
+          Full 5 U →
+            Full 6 V → 0.40026 * Real.log ↑T ≤ Real.log (↑U ^ (1 / 3) + ↑V ^ (1 / 3)) + 3.002 + Real.log ↑U / 30
+  OAI.NumberTheory.Beal.Cyclic.RationalBounds.c3_lt : ∀ {T U V : ℕ},
+      PrimitiveSum T U V → Full 7 T → Full 3 U → Full 3 V → max U V ≤ 2 * T → max T (max U V) < 2 ^ 112
+constructor:
+  OAI.NumberTheory.Beal.Cyclic.RationalBounds.mk
+    (c4_lt : ∀ {T U V : ℕ}, PrimitiveSum T U V → Full 4 T → Full 4 U → Full 4 V → max T (max U V) < 2 ^ 74)
+    (c6 :
+      ∀ {T U V : ℕ},
+        PrimitiveSum T U V →
+          Full 3 T →
+            Full 5 U →
+              Full 6 V → 0.40026 * Real.log ↑T ≤ Real.log (↑U ^ (1 / 3) + ↑V ^ (1 / 3)) + 3.002 + Real.log ↑U / 30)
+    (c3_lt :
+      ∀ {T U V : ℕ},
+        PrimitiveSum T U V → Full 7 T → Full 3 U → Full 3 V → max U V ≤ 2 * T → max T (max U V) < 2 ^ 112) :
+    Cyclic.RationalBounds
+OAI.NumberTheory.Beal.Cyclic.RationalBounds.c4_lt (self : Cyclic.RationalBounds) {T U V : ℕ} :
+  PrimitiveSum T U V → Full 4 T → Full 4 U → Full 4 V → max T (max U V) < 2 ^ 74
+'integer_flag_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

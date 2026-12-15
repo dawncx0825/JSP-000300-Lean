@@ -1,0 +1,6 @@
+'Erdos364.Relative.AP12.L_zero_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.AP12.T_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.AP12.twist_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.AP12.doubled_pnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.split12_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Relative.inert12_result' depends on axioms: [propext, Classical.choice, Quot.sound]

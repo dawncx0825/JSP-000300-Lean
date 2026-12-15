@@ -1,0 +1,19 @@
+'Erdos364.Sieve.Approx.Band.Head257.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+       32.92 real        60.33 user        16.30 sys
+          2282946560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              495271  page reclaims
+               17945  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  85  voluntary context switches
+             1215747  involuntary context switches
+        344236615734  instructions retired
+        229432312708  cycles elapsed
+          1645051448  peak memory footprint

@@ -1,0 +1,155 @@
+start LiftRun64 2026-12-16 01:34:28
+checked LiftRun64 775.78 368.68 58.87
+start LiftRun128 2026-12-16 01:47:25
+checked LiftRun128 357.22 230.48 57.56
+reuse LiftRun300
+start Partition300 2026-12-16 01:53:22
+checked Partition300 9.64 1.56 2.49
+start LiftRun400 2026-12-16 01:53:32
+checked LiftRun400 126.64 100.58 20.6
+start Partition400 2026-12-16 01:55:39
+checked Partition400 4.07 1.43 1.8
+start LiftRun500 2026-12-16 01:55:43
+checked LiftRun500 119.65 92.64 20.98
+start Partition500 2026-12-16 01:57:43
+checked Partition500 4.27 1.53 1.81
+start LiftRun600 2026-12-16 01:57:48
+checked LiftRun600 108.42 87.05 20.36
+start Partition600 2026-12-16 01:59:36
+checked Partition600 2.52 1.24 1.17
+start LiftRun700 2026-12-16 01:59:39
+checked LiftRun700 84.03 76.32 20.84
+start Partition700 2026-12-16 02:01:03
+checked Partition700 3.67 1.46 1.42
+start LiftRun800 2026-12-16 02:01:07
+checked LiftRun800 107.65 79.47 20.63
+start Partition800 2026-12-16 02:02:55
+checked Partition800 5.0 1.63 1.97
+start LiftRun900 2026-12-16 02:03:00
+checked LiftRun900 102.26 81.13 20.56
+start Partition900 2026-12-16 02:04:43
+checked Partition900 4.73 1.5 1.87
+start LiftRun1000 2026-12-16 02:04:48
+checked LiftRun1000 105.97 83.1 16.89
+start Partition1000 2026-12-16 02:06:34
+checked Partition1000 4.03 1.48 1.41
+start LiftRun1100 2026-12-16 02:06:38
+checked LiftRun1100 105.91 83.56 20.0
+start Partition1100 2026-12-16 02:08:25
+checked Partition1100 9.38 1.59 2.65
+start LiftRun1200 2026-12-16 02:08:34
+checked LiftRun1200 100.56 78.88 19.9
+start Partition1200 2026-12-16 02:10:15
+checked Partition1200 2.73 1.32 1.02
+start LiftRun1300 2026-12-16 02:10:18
+checked LiftRun1300 96.76 76.73 24.4
+start Partition1300 2026-12-16 02:11:55
+checked Partition1300 7.3 1.65 1.88
+start LiftRun1400 2026-12-16 02:12:03
+checked LiftRun1400 115.49 86.98 19.46
+start Partition1400 2026-12-16 02:13:59
+checked Partition1400 7.58 1.77 2.38
+start LiftRun1500 2026-12-16 02:14:07
+checked LiftRun1500 114.01 87.01 18.65
+start Partition1500 2026-12-16 02:16:01
+checked Partition1500 11.89 1.65 2.56
+start LiftRun1600 2026-12-16 02:16:13
+checked LiftRun1600 105.1 83.6 17.01
+start Partition1600 2026-12-16 02:17:59
+checked Partition1600 3.41 1.39 1.5
+start LiftRun1700 2026-12-16 02:18:02
+checked LiftRun1700 98.02 81.11 18.21
+start Partition1700 2026-12-16 02:19:40
+checked Partition1700 2.25 1.14 1.06
+start LiftRun1800 2026-12-16 02:19:43
+checked LiftRun1800 92.15 78.0 16.18
+start Partition1800 2026-12-16 02:21:15
+checked Partition1800 5.47 1.65 2.01
+start LiftRun1900 2026-12-16 02:21:21
+checked LiftRun1900 124.43 90.61 19.93
+start Partition1900 2026-12-16 02:23:26
+checked Partition1900 6.01 1.61 1.99
+start LiftRun2000 2026-12-16 02:23:33
+checked LiftRun2000 138.14 87.32 22.28
+start Partition2000 2026-12-16 02:25:51
+checked Partition2000 5.21 1.69 1.61
+start LiftRun2100 2026-12-16 02:25:57
+checked LiftRun2100 123.19 87.81 25.18
+start Partition2100 2026-12-16 02:28:00
+checked Partition2100 2.53 1.27 1.12
+start LiftRun2200 2026-12-16 02:28:03
+checked LiftRun2200 87.54 78.91 16.95
+start Partition2200 2026-12-16 02:29:31
+checked Partition2200 2.73 1.35 1.14
+start LiftRun2300 2026-12-16 02:29:34
+checked LiftRun2300 112.06 91.0 26.2
+start Partition2300 2026-12-16 02:31:27
+checked Partition2300 3.96 1.47 1.48
+start LiftRun2400 2026-12-16 02:31:31
+checked LiftRun2400 120.03 94.1 22.09
+start Partition2400 2026-12-16 02:33:31
+checked Partition2400 4.13 1.48 1.71
+start LiftRun2500 2026-12-16 02:33:36
+checked LiftRun2500 117.68 93.01 18.87
+start Partition2500 2026-12-16 02:35:34
+checked Partition2500 3.29 1.4 1.27
+start LiftRun2600 2026-12-16 02:35:38
+checked LiftRun2600 119.93 94.28 24.58
+start Partition2600 2026-12-16 02:37:38
+checked Partition2600 3.52 1.4 1.38
+start LiftRun2700 2026-12-16 02:37:42
+checked LiftRun2700 109.55 89.38 24.69
+start Partition2700 2026-12-16 02:39:32
+checked Partition2700 11.79 1.67 2.72
+start LiftRun2800 2026-12-16 02:39:44
+checked LiftRun2800 123.03 92.08 28.81
+start Partition2800 2026-12-16 02:41:48
+checked Partition2800 5.18 1.39 1.57
+start LiftRun2900 2026-12-16 02:41:53
+checked LiftRun2900 113.29 93.83 29.15
+start Partition2900 2026-12-16 02:43:47
+checked Partition2900 4.17 1.45 1.5
+start LiftRun3000 2026-12-16 02:43:51
+checked LiftRun3000 150.08 107.32 38.29
+start Partition3000 2026-12-16 02:46:22
+checked Partition3000 10.72 1.69 2.56
+start LiftRun3100 2026-12-16 02:46:33
+checked LiftRun3100 138.2 102.32 34.9
+start Partition3100 2026-12-16 02:48:51
+checked Partition3100 6.97 1.53 1.93
+start LiftRun3200 2026-12-16 02:48:59
+checked LiftRun3200 127.96 97.32 35.42
+start Partition3200 2026-12-16 02:51:08
+checked Partition3200 7.08 1.73 2.01
+start LiftRun3300 2026-12-16 02:51:16
+checked LiftRun3300 146.59 105.81 42.82
+start Partition3300 2026-12-16 02:53:42
+checked Partition3300 9.55 1.59 2.31
+start LiftRun3400 2026-12-16 02:53:52
+checked LiftRun3400 142.12 100.97 53.1
+start Partition3400 2026-12-16 02:56:15
+checked Partition3400 4.36 1.49 1.67
+start LiftRun3500 2026-12-16 02:56:20
+checked LiftRun3500 121.77 97.03 36.15
+start Partition3500 2026-12-16 02:58:22
+checked Partition3500 3.6 1.5 1.43
+start LiftRun3600 2026-12-16 02:58:26
+checked LiftRun3600 123.88 96.14 48.66
+start Partition3600 2026-12-16 03:00:30
+checked Partition3600 5.07 1.39 1.91
+start LiftRun3700 2026-12-16 03:00:36
+checked LiftRun3700 122.23 94.78 54.09
+start Partition3700 2026-12-16 03:02:38
+checked Partition3700 4.08 1.46 1.52
+start LiftRun3800 2026-12-16 03:02:43
+checked LiftRun3800 132.85 101.8 54.54
+start Partition3800 2026-12-16 03:04:56
+checked Partition3800 4.15 1.51 1.61
+start LiftRun3900 2026-12-16 03:05:01
+checked LiftRun3900 137.24 105.95 66.12
+start Partition3900 2026-12-16 03:07:18
+checked Partition3900 4.14 1.45 1.68
+start LiftRun4000 2026-12-16 03:07:23
+checked LiftRun4000 118.25 96.16 45.35
+start Partition4000 2026-12-16 03:09:22
+checked Partition4000 2.28 1.14 1.03

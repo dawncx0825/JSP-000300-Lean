@@ -1,0 +1,19 @@
+'Erdos364.Fraction.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+       33.70 real         1.78 user         5.05 sys
+          1414889472  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              222831  page reclaims
+               69189  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                7871  voluntary context switches
+              204376  involuntary context switches
+         21399068103  instructions retired
+         21013380529  cycles elapsed
+           339035984  peak memory footprint

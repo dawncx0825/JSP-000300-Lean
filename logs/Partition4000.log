@@ -1,0 +1,20 @@
+'Erdos364.Finite.block4000' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos364.Finite.block4000 (budget : Erdos364.Three.Budget) : Erdos364.Finite.Block 4000 4096
+        2.27 real         1.14 user         1.03 sys
+          2531131392  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              200279  page reclaims
+                 182  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 135  voluntary context switches
+                8999  involuntary context switches
+         15831809315  instructions retired
+          6792945868  cycles elapsed
+           417079952  peak memory footprint

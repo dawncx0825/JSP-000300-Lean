@@ -1,0 +1,22 @@
+'Erdos364.Fraction.FormB7A1X0H0.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB7A1X0H1.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB7A1X0H2.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos364.Fraction.FormB7.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+      235.60 real       118.51 user        11.19 sys
+          2663579648  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              865909  page reclaims
+                6418  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3711  voluntary context switches
+              970330  involuntary context switches
+        571260109428  instructions retired
+        387683239866  cycles elapsed
+           896313416  peak memory footprint
