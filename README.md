@@ -18,6 +18,8 @@ theorem erdos_364 :
 'StatementCheck.original' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
+The [isolated source rebuild](verification/README.md) passed for the [pinned proof commit](https://github.com/dawncx0825/JSP-000300-Lean/commit/d1344db5b7ea267daa381975388b9969ba17aa5e). All 1,553 modules have compiled receipts. The [second axiom check](verification/statement.log) agrees with the first.
+
 ## Reproduce
 
 Use a fresh checkout on macOS or Linux, with elan, Bash, Python 3.9+, shasum and /usr/bin/time. The [toolchain](lean-toolchain) is Lean 4.34.1. The [manifest](lake-manifest.json) pins mathlib at d13f23b723b8a846827a245b89c10fc7d3f11612. The repository includes the required OpenAI source modules at d8a83e95f2784780115951f4e26343f0de305676 and their [license](vendor/LICENSE).

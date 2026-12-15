@@ -5,8 +5,9 @@
 and [axiom audit](AXIOMS.md). Both conclusions depend only on propext,
 Classical.choice and Quot.sound. The direct build used a cache of the pinned
 OpenAI dependencies. The four terminal modules passed [leanchecker replay](logs/terminal-replay.log). Project proofs and computational witnesses were
-checked with Lean. The independent rebuild of the full closure from the
-vendored sources is in progress. No claim of third-party review is made.
+checked with Lean. The independent rebuild passed for the entire closure. See the
+[verification record](verification/README.md) for the commit, timings, receipt
+checks and final axiom output. No claim of third-party review is made.
 
 The [source inventory](logs/official-source.log) covers 1,553 Lean modules,
 including 736 upstream modules. Its 136,835,208 source bytes exclude mathlib.

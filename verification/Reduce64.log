@@ -1,0 +1,3 @@
+Erdos364.Relative.remaining64 (middle : Erdos364.Finite.Block 32 64) :
+  ¬∃ n, n.Powerful ∧ (n + 1).Powerful ∧ (n + 2).Powerful
+'Erdos364.Relative.remaining64' depends on axioms: [propext, Classical.choice, Quot.sound]
